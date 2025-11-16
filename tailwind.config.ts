@@ -57,6 +57,12 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "cv-header": "hsl(var(--cv-header-bg))",
+        "cv-sidebar": "hsl(var(--cv-sidebar-bg))",
+        "cv-accent": "hsl(var(--cv-section-accent))",
+      },
+      transitionProperty: {
+        smooth: "var(--transition-smooth)",
       },
       borderRadius: {
         lg: "var(--radius)",
