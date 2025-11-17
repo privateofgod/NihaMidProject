@@ -4,36 +4,38 @@ import { Card } from "@/components/ui/card";
 export const CVMainContent = () => {
   const experiences = [
     {
-      title: "Senior Full Stack Developer",
-      company: "Tech Innovations Inc.",
-      period: "2021 - Present",
-      description: "Leading development of scalable web applications using React, Node.js, and AWS. Mentoring junior developers and implementing best practices.",
-      achievements: [
-        "Reduced application load time by 40%",
-        "Led migration to microservices architecture",
-        "Implemented CI/CD pipeline reducing deployment time by 60%"
-      ]
+  title: "Front-End & HCI Student Researcher",
+  company: "Universitas Klabat",
+  period: "2023 - Present",
+  description: "Focusing on Human-Computer Interaction, front-end development, and modern web design practices. Actively building academic and personal projects while strengthening UI/UX and coding skills.",
+  achievements: [
+    "Designed and developed multiple responsive web interfaces",
+    "Explored HCI principles to improve user experience",
+    "Created front-end components using HTML, CSS, JavaScript, and React",
+    "Collaborated on group projects applying usability and accessibility standards"
+  ]
+},
+{
+  title: "Front-End Developer (Academic Projects)",
+  company: "Independent & Course Projects",
+  period: "2023 - Present",
+  description: "Building web-based projects as part of coursework and independent learning, focusing on clean design and user-centered interfaces.",
+  achievements: [
+    "Developed interactive UI layouts for academic assignments",
+    "Practiced web design principles such as typography, layout, and color theory",
+    "Improved front-end code quality through continuous learning",
+    "Gained experience using Git and GitHub for version control"
+  ]
+
     },
     {
-      title: "Full Stack Developer",
-      company: "Digital Solutions Co.",
-      period: "2019 - 2021",
-      description: "Developed and maintained multiple client projects using modern web technologies.",
+      title: "NIha Hardiyanti",
+      company: "Student Universitas Klabat",
+      period: "2023 - Sekarang",
+      description: "Started career building responsive web applications and learning industry bCurrently pursuing a Bachelor's degree in Computer Science and actively building web projects to strengthen practical skillsest practices.",
       achievements: [
-        "Built 15+ production-ready applications",
-        "Improved code quality through automated testing",
-        "Collaborated with cross-functional teams"
-      ]
-    },
-    {
-      title: "Junior Developer",
-      company: "StartUp Ventures",
-      period: "2017 - 2019",
-      description: "Started career building responsive web applications and learning industry best practices.",
-      achievements: [
-        "Developed 5+ client websites",
-        "Learned modern JavaScript frameworks",
-        "Participated in code reviews and agile ceremonies"
+        "Built several personal and academic web projects",
+        "Learning modern JavaScript frameworks and front-end technologies"
       ]
     }
   ];
@@ -41,9 +43,9 @@ export const CVMainContent = () => {
   const education = [
     {
       degree: "Bachelor of Computer Science",
-      institution: "University of Technology",
-      period: "2013 - 2017",
-      description: "Graduated with honors. Focus on Software Engineering and Web Development."
+      institution: "University Klabat",
+      period: "2023 - sekarang",
+      description: "Currently studying Software Engineering and Web Development."
     }
   ];
 
@@ -58,11 +60,11 @@ export const CVMainContent = () => {
           <h2 className="text-2xl font-bold text-card-foreground">About Me</h2>
         </div>
         <p className="text-muted-foreground leading-relaxed">
-          Passionate Full Stack Developer with 6+ years of experience building scalable web applications. 
-          Specialized in React, Node.js, and cloud technologies. Strong advocate for clean code, 
-          test-driven development, and continuous learning. Experienced in leading development teams 
-          and delivering high-quality software solutions that drive business value.
-        </p>
+  Passionate Computer Science student with a strong interest in Human-Computer Interaction,
+  front-end development, and modern web design. Currently building academic and personal projects 
+  using React and other front-end tools while continuously improving design and usability skills. 
+  Committed to writing clean, maintainable code and creating user-centered digital experiences.
+</p>
       </Card>
 
       {/* Experience */}

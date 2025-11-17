@@ -1,5 +1,5 @@
 import { Mail, Phone, MapPin, Linkedin, Github } from "lucide-react";
-import profilePhoto from "@/assets/profile-photo.jpg";
+import profilePhoto from "@/assets/nhaa.jpg";
 
 export const CVHeader = () => {
   return (
@@ -21,24 +21,24 @@ export const CVHeader = () => {
           
           <div className="flex-1 text-center md:text-left">
             <h1 className="text-4xl md:text-5xl font-bold mb-2 animate-in fade-in slide-in-from-bottom-4 duration-700">
-              John Anderson
+              Niha Hardiyanti
             </h1>
             <p className="text-xl md:text-2xl text-secondary mb-4 animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150">
-              Full Stack Developer
+             Computer Science Student
             </p>
             
             <div className="flex flex-wrap gap-4 justify-center md:justify-start text-sm animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300">
               <a href="mailto:john@example.com" className="flex items-center gap-2 hover:text-secondary transition-colors">
                 <Mail className="w-4 h-4" />
-                john@example.com
+                nihahardiyanti033@gmail.com
               </a>
               <a href="tel:+1234567890" className="flex items-center gap-2 hover:text-secondary transition-colors">
                 <Phone className="w-4 h-4" />
-                +1 (234) 567-890
+                +62 858-2474-1311
               </a>
               <span className="flex items-center gap-2">
                 <MapPin className="w-4 h-4" />
-                San Francisco, CA
+              Manado Indonesia
               </span>
             </div>
             

@@ -3,23 +3,25 @@ import { Card } from "@/components/ui/card";
 
 export const CVSidebar = () => {
   const skills = [
-    { name: "React", level: 90 },
-    { name: "TypeScript", level: 85 },
-    { name: "Node.js", level: 80 },
-    { name: "Python", level: 75 },
-    { name: "SQL", level: 70 },
+    { name: "HTML & CSS", level: 85 },
+    { name: "JavaScript", level: 75 },
+    { name: "React", level: 70 },
+    { name: "UI/UX Design", level: 80 },
+    { name: "Figma", level: 82 },
+    { name: "Git & GitHub", level: 78 },
+    { name: "HCI Principles", level: 70 }
   ];
 
   const languages = [
-    { name: "English", level: "Native" },
-    { name: "Spanish", level: "Professional" },
-    { name: "French", level: "Intermediate" },
+  { name: "Indonesian", level: "Native" },
+  { name: "English", level: "Intermediate" }
   ];
 
   const certifications = [
-    "AWS Certified Developer",
-    "Google Cloud Professional",
-    "React Advanced Certification",
+  "Front-End Web Development Course (HTML, CSS, JavaScript)",
+  "Responsive Web Design Certification",
+  "UI/UX Fundamentals – Human-Computer Interaction",
+  "React Beginner to Intermediate Course"
   ];
 
   return (

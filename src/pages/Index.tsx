@@ -21,7 +21,7 @@ const Index = () => {
       
       <footer className="bg-cv-header text-primary-foreground py-6 mt-12">
         <div className="max-w-6xl mx-auto px-4 text-center">
-          <p className="text-sm">© 2024 John Anderson. All rights reserved.</p>
+          <p className="text-sm">© 2025 Niha Hardiyanti. All rights reserved.</p>
         </div>
       </footer>
     </div>
